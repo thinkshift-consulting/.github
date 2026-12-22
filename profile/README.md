@@ -1,5 +1,5 @@
 <p align="left">
-  <a href="https://thinkshiftconsult.com"><img src="./thinkshift-logo.png" alt="ThinkShift logo" height="48"></a>
+  <a href="https://thinkshiftconsult.com"><img src="./ThinkShift%20Social%20Profile%20Pic.png" alt="ThinkShift logo" height="48"></a>
 </p>
 
 # ThinkShift: MVP development and product building in Dubai, UAE
