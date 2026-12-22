@@ -12,7 +12,7 @@ ThinkShift turns ideas into real, working digital products for founders and comp
 |---|---|---|
 | Who builds | We build it for you | You build it, with live 1:1 guidance |
 | What you get | A working MVP with real logins, a real database and its own web address | Your own product, built and launched in 4 weeks with AI as your coding partner |
-| Price | Starting AED 9,900, depending on complexity and urgency | AED 2,490, one-time |
+| Price | Starting AED 9,900, depending on complexity and urgency | AED 2,990, one-time |
 | Learn more | [thinkshiftconsult.com/mvp-sprint](https://thinkshiftconsult.com/mvp-sprint) | [thinkshiftconsult.com/build-lab](https://thinkshiftconsult.com/build-lab) |
 
 ## What we build
